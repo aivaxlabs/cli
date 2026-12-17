@@ -208,7 +208,7 @@ const rerank = {
 };
 
 const decide = {
-    description: "Evaluate semantic decisions (noul, choice, score) over a state or a conversation input.",
+    description: "Evaluate semantic decisions (noul, choice, score, box, extraction) over a state or a conversation input. Box requires a PNG or JPEG image; check supported types with models catalog decisions.",
     options: {
         model: { alias: "m", value: "<model>", description: "Semantic decision model." },
         state: { value: "<json>", description: "JSON state (JSON, @file or -). Not combinable with --input." },
