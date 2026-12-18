@@ -285,7 +285,7 @@ const evaluate = {
         noUserExit: { description: "Do not let the simulated user end the conversation early." },
         lossThreshold: { value: "<n>", number: true, description: "Score below which judge verdicts count toward a loss (default 0.2)." },
         baseThreshold: { value: "<n>", number: true, description: "Score at or above which the goal is reached (default 0.9)." },
-        quality: { alias: "q", value: "<level>", description: "Simulator and judge profile: low, medium or high (default medium)." },
+        quality: { alias: "q", value: "<level>", description: "Simulator and judge profile: low, medium, high, or opt-in text-only fast (default medium)." },
         metadata: { value: "<json>", description: "String metadata forwarded to the gateway (JSON, @file or -)." },
         user: { alias: "u", value: "<id>", description: "External user ID forwarded to the gateway." },
         data: dataOption()
