@@ -82,7 +82,7 @@ const subscription = {
         portal: { description: "Open a payment-methods portal session.", run: ctx => call(ctx, "POST", "/api/v1/subscriptions/payment-methods/portal") },
         plan: {
             description: "Change the account plan.",
-            options: { plan: { alias: "p", value: "<plan>", required: true, description: "Free, Pro or Max." } },
+            options: { plan: { alias: "p", value: "<plan>", required: true, description: "Pro, Max, Ultimate, CoderLite or CoderPlus." } },
             async run(ctx) {
                 await confirm(ctx, `Change the plan to ${ctx.options.plan}?`);
                 await call(ctx, "POST", "/api/v1/subscriptions/plan", { body: { plan: ctx.options.plan } });
